@@ -395,3 +395,5 @@ The dashboard has landmarks, a skip link, labelled controls and graphics, keyboa
 MIT, see [LICENSE](LICENSE).
 
 Clash Royale is a trademark of Supercell. This is an unofficial research project with no affiliation to Supercell.
+
+Submitted by Sriyazhini S. Role: demo data and testing support.
